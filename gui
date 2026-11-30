@@ -1,4 +1,29 @@
 
+import base64
+
+# Arquivo contendo o ZIP codificado em Base64
+arquivo_entrada = "arquivo_base64.txt"
+
+# ZIP reconstruído
+arquivo_saida = "arquivo_recuperado.zip"
+
+with open(arquivo_entrada, "r", encoding="utf-8") as f:
+    conteudo_base64 = f.read()
+
+dados_zip = base64.b64decode(conteudo_base64)
+
+with open(arquivo_saida, "wb") as f:
+    f.write(dados_zip)
+
+print("Conversão concluída!")
+print(f"Arquivo gerado: {arquivo_saida}")
+
+
+
+
+
+
+
 preciso de uma ajuda.
 
 que preciso copiar um código do github que esta com HTML muito grande pq dentro dele ele usa o threejs, e quando eu copio, ele cracha.
